@@ -1,0 +1,113 @@
+<html>
+
+<head>
+    <title>Logo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="navbar">
+
+        <div class="logo">
+            LOGO
+        </div>
+
+        <div class="search-container">
+            <input type="text" placeholder="Search Product">
+        </div>
+
+        <div class="buttons">
+            <button id="aboutUs">About Us</button>
+            <button id="contact">Contact</button>
+            <button id="signup">Signup</button>
+            <button id="login">Login</button>
+        </div>
+
+    </div>
+
+    <div class="main-container">
+
+        <div class="left-sidebar">
+            <h2 id="total">Total Items: <span id="c">5</span></h2>
+        </div>
+
+        <div class="products-section">
+
+            <div class="product-card" id="p1">
+                <div class="image">Image</div>
+
+                <div class="details">
+                    <span>Name</span>
+                    <span>Price</span>
+                </div>
+
+                <button class="add-btn" onclick="addItem()">+</button>
+            </div>
+
+            <div class="product-card" id="p2">
+                <div class="image">Image</div>
+
+                <div class="details">
+                    <span>Name</span>
+                    <span>Price</span>
+                </div>
+
+                <button class="add-btn" onclick="addItem()">+</button>
+            </div>
+
+            <div class="product-card" id="p3">
+                <div class="image">Image</div>
+
+                <div class="details">
+                    <span>Name</span>
+                    <span>Price</span>
+                </div>
+
+                <button class="add-btn" onclick="addItem()">+</button>
+            </div>
+
+            <div class="product-card" id="p4">
+                <div class="image">Image</div>
+
+                <div class="details">
+                    <span>Name</span>
+                    <span>Price</span>
+                </div>
+
+                <button class="add-btn" onclick="addItem()">+</button>
+            </div>
+
+            <div class="product-card" id="p5">
+                <div class="image">Image</div>
+
+                <div class="details">
+                    <span>Name</span>
+                    <span>Price</span>
+                </div>
+
+                <button class="add-btn" onclick="addItem()">+</button>
+            </div>
+
+        </div>
+
+        <div class="right-sidebar">
+
+            <h2 id="items">Added Items : <span id="count"> 0</span></h2>
+
+            <div class="cart-items">
+                <p>Name Price</p>
+                <p>Name Price</p>
+            </div>
+
+            <h3>Total Price : Price</h3>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
